@@ -187,5 +187,16 @@ As one building a civilizational geodesic in DrK-School, Surely there are seeds 
 
 ---
 
+Now I have the full picture. The site is the corpus. The pentad is the spine. Let me read what's already there across all five levels, then write the seeds that are missing — one per tier, one per subject where the gap is most obvious.
 
+The gaps I can see:
 
+- **Kindergarten**: Stats done (S101–S105). No Music or Technology at 1xx.
+- **Primary**: Music (M201–M202) exists. No Stats, no Technology at 2xx.
+- **Secondary**: Technology (T301–T307) exists. No Stats at 3xx.
+- **University**: All three subjects exist. Solid.
+- **Research**: All three subjects exist. Solid.
+
+The *behold-the-man* corpus gives me the exact content vocabulary: Ω, geodesic, compression, FGT, hippocampus, append-only ledger, eigenmode, Nietzsche, AlphaGo, Hassabis, Amodei. These aren't decorations — they're the curriculum.
+
+Writing: **M101** (Music · Kindergarten), **T201** (Technology · Primary), **S301** (Statistics · Secondary), plus the registry entries for the three new course blocks they need.Good. I have everything I need. Writing three files now.Now the registry entries for the three new course blocks:
